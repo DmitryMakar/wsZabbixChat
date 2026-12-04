@@ -1,10 +1,10 @@
 #!/bin/bash
 
 cd wsServer
-npm install
+npm install --no-fund
 cd ../
 
-cd wsBridge
+cd wsBridge --no-fund
 npm install
 cd ../
 
